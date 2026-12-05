@@ -1,0 +1,274 @@
+/* Radio Programming prototype styles.
+   Dark theme is the default. Light theme is set with data-theme="light" on the html element.
+   Text size is set in points by the size control, through the --base-size variable. */
+
+:root {
+  --base-size: 16pt;
+}
+
+html[data-theme="dark"] {
+  --bg: #000000;
+  --surface: #111111;
+  --text: #ffffff;
+  --muted: #e8e8e8;
+  --link: #66d9ff;
+  --link-visited: #d9b3ff;
+  --border: #ffffff;
+  --button-bg: #000000;
+  --button-text: #ffffff;
+  --focus: #ffd700;
+  --table-head-bg: #222222;
+  --table-alt-bg: #161616;
+}
+
+html[data-theme="light"] {
+  --bg: #ffffff;
+  --surface: #f2f2f2;
+  --text: #000000;
+  --muted: #222222;
+  --link: #003fa3;
+  --link-visited: #5b21b6;
+  --border: #000000;
+  --button-bg: #ffffff;
+  --button-text: #000000;
+  --focus: #b35c00;
+  --table-head-bg: #e8e8e8;
+  --table-alt-bg: #f7f7f7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: var(--base-size);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Verdana, Geneva, Tahoma, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--bg);
+  color: var(--link);
+  padding: 0.5em 1em;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+header, nav, main, footer {
+  max-width: 60em;
+  margin: 0 auto;
+  padding: 0.75em 1em;
+}
+
+header {
+  border-bottom: 3px solid var(--border);
+}
+
+.site-name {
+  font-size: 1.5em;
+  font-weight: bold;
+  margin: 0.25em 0;
+}
+
+.tagline {
+  margin: 0.25em 0 0.75em 0;
+  color: var(--muted);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  align-items: center;
+  margin: 0.5em 0;
+}
+
+.controls .size-label {
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em 1.25em;
+}
+
+nav a {
+  font-weight: bold;
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+}
+
+a:visited {
+  color: var(--link-visited);
+}
+
+a:focus, button:focus, input:focus, select:focus, textarea:focus, summary:focus {
+  outline: 4px solid var(--focus);
+  outline-offset: 2px;
+}
+
+button {
+  background: var(--button-bg);
+  color: var(--button-text);
+  border: 3px solid var(--border);
+  border-radius: 0.35em;
+  padding: 0.45em 1em;
+  font-size: 1em;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  text-decoration: underline;
+}
+
+button[disabled] {
+  opacity: 0.6;
+  cursor: not-allowed;
+  text-decoration: none;
+}
+
+input, select, textarea {
+  background: var(--bg);
+  color: var(--text);
+  border: 3px solid var(--border);
+  border-radius: 0.3em;
+  padding: 0.4em 0.6em;
+  font-size: 1em;
+  font-family: inherit;
+  max-width: 100%;
+}
+
+textarea {
+  width: 100%;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin: 0.75em 0 0.25em 0;
+}
+
+fieldset {
+  border: 3px solid var(--border);
+  border-radius: 0.4em;
+  margin: 1em 0;
+  padding: 0.75em 1em 1em 1em;
+}
+
+legend {
+  font-weight: bold;
+  padding: 0 0.4em;
+}
+
+.check-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6em;
+  margin: 0.5em 0;
+}
+
+.check-row input[type="checkbox"] {
+  width: 1.4em;
+  height: 1.4em;
+  margin-top: 0.15em;
+  flex: none;
+}
+
+.check-row label {
+  margin: 0;
+  font-weight: normal;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1em 0;
+}
+
+caption {
+  text-align: left;
+  font-weight: bold;
+  padding: 0.5em 0;
+}
+
+th, td {
+  border: 2px solid var(--border);
+  padding: 0.45em 0.6em;
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  background: var(--table-head-bg);
+}
+
+tbody tr:nth-child(even) {
+  background: var(--table-alt-bg);
+}
+
+details {
+  border: 3px solid var(--border);
+  border-radius: 0.4em;
+  margin: 0.75em 0;
+  padding: 0.6em 1em;
+  background: var(--surface);
+}
+
+summary {
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0.25em 0;
+}
+
+.notice {
+  border: 3px solid var(--border);
+  border-radius: 0.4em;
+  background: var(--surface);
+  padding: 0.75em 1em;
+  margin: 1em 0;
+}
+
+.status {
+  min-height: 1.6em;
+  font-weight: bold;
+  margin: 0.75em 0;
+}
+
+footer {
+  border-top: 3px solid var(--border);
+  margin-top: 2em;
+  color: var(--muted);
+}
+
+footer p {
+  margin: 0.35em 0;
+}
+
+ol.steps li {
+  margin: 0.5em 0;
+}
+
+.sample-tag {
+  font-weight: bold;
+  text-transform: uppercase;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radio Programming — program your radio from the web</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js"></script>
+</head>
+<body data-page="index">
+<a class="skip-link" href="#main">Skip to main content</a>
+<header>
+<p class="site-name">Radio Programming</p>
+<p class="tagline">Program your amateur radio from the web. Built for blind, low-vision, and deafblind operators first.</p>
+<div class="controls" role="group" aria-label="Display settings">
+<button type="button" id="theme-toggle" aria-label="Switch to light theme">Light theme</button>
+<button type="button" id="size-down">Smaller text</button>
+<button type="button" id="size-up">Bigger text</button>
+<span class="size-label" id="size-label">Text size: 16 points</span>
+</div>
+</header>
+<nav aria-label="Main">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="radios.html">Radios</a></li>
+<li><a href="cables.html">Cables</a></li>
+<li><a href="builder.html">Build a channel list</a></li>
+<li><a href="instructions.html">Connection steps</a></li>
+<li><a href="resources.html">Resources</a></li>
+</ul>
+</nav>
+<main id="main">
+<h1>Program your radio from the web</h1>
+<p>This site will program your amateur radio for you. You pick your radio. You pick what you want on it. The site builds the channel list and sends it to your radio through its programming cable. It is built so a blind operator can do the whole job with a screen reader or a Braille display, with no sighted help.</p>
+<div class="notice">
+<h2>Prototype status</h2>
+<p>This is Phase 1, a test build. The data on this site is sample data. There are no accounts yet. The site cannot write to your radio yet. What works now: the radio list, the cable list, the channel list builder, and a CHIRP file you can download and use in CHIRP on your own computer. Direct radio writing from this page comes in the next step.</p>
+</div>
+<h2>Who this is for</h2>
+<p>This service is for amateur radio operators who find radio programming hard. That includes blind operators, low-vision operators, and deafblind operators. It also works for sighted operators who just want the job done fast. A deafblind operator can run digital modes and read the radio with a Braille display, so this site is built to work with Braille displays and Braille keyboards, not just speech.</p>
+<h2>How it will work</h2>
+<ol class="steps">
+<li>Pick your radio from the list.</li>
+<li>Pick what you want on it. You can tick boxes, or type or say plain words like "repeaters and weather".</li>
+<li>Get the right cable for your radio. The site tells you which one.</li>
+<li>Plug the cable in and turn the radio on or off the way the steps for your model say.</li>
+<li>The site sends the channel list to your radio. In this test build, you download a CHIRP file instead.</li>
+</ol>
+<h2>Who made this</h2>
+<p>The idea came from Patricia Hawkins, KE0TGA, and Gregory Rosenberg, AB9MZ. They are both admins of Visually Inconvenienced Hams, a group for blind and visually impaired amateur radio operators.</p>
+<h2>Get an AI helper of your own</h2>
+<p>This site was built with help from Muse, an AI assistant from Meta. Muse can answer questions by voice or text, read pages aloud, and help plan radio setups. If you want an AI helper of your own, look for Muse from Meta in your phone app store.</p>
+<h2>Access</h2>
+<p>Built toward WCAG 2.2 AA. Not yet independently checked. The page uses headings, landmarks, and real labels on every control, so screen readers and Braille displays can move through it fast. Text size is set in points, and your display choices are saved on your device.</p>
+</main>
+<footer>
+<p>Version 0.1.0. Date: 2026-12-05. Built 11:45 Central. TLP:WHITE.</p>
+<p>Built toward WCAG 2.2 AA. Not yet independently checked.</p>
+<p>Prototype. Standard channel sets are real. Repeater and public safety entries are sample data.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build a channel list — Radio Programming</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js"></script>
+</head>
+<body data-page="builder">
+<a class="skip-link" href="#main">Skip to main content</a>
+<header>
+<p class="site-name">Radio Programming</p>
+<p class="tagline">Program your amateur radio from the web. Built for blind, low-vision, and deafblind operators first.</p>
+<div class="controls" role="group" aria-label="Display settings">
+<button type="button" id="theme-toggle" aria-label="Switch to light theme">Light theme</button>
+<button type="button" id="size-down">Smaller text</button>
+<button type="button" id="size-up">Bigger text</button>
+<span class="size-label" id="size-label">Text size: 16 points</span>
+</div>
+</header>
+<nav aria-label="Main">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="radios.html">Radios</a></li>
+<li><a href="cables.html">Cables</a></li>
+<li><a href="builder.html">Build a channel list</a></li>
+<li><a href="instructions.html">Connection steps</a></li>
+<li><a href="resources.html">Resources</a></li>
+</ul>
+</nav>
+<main id="main">
+<h1>Build a channel list</h1>
+<p>Pick your radio, tick what you want on it, and build your list. You can then download a CHIRP file and use it in CHIRP on your own computer. Some of the channel data here is <span class="sample-tag">sample data</span>. The repeater and public safety entries are test data only, and the public safety entries are receive only, with transmit turned off. The UHF itinerant, GMRS and FRS, marine VHF, and CB entries are the standard published channel sets, and they are also receive only, with transmit turned off.</p>
+
+<label for="radio-select">Your radio</label>
+<select id="radio-select"></select>
+
+<fieldset>
+<legend>What do you want on your radio</legend>
+<div class="check-row">
+<input type="checkbox" id="group-repeaters">
+<label for="group-repeaters">Repeaters near me (sample)</label>
+</div>
+<div class="check-row">
+<input type="checkbox" id="group-simplex">
+<label for="group-simplex">Simplex calling frequencies</label>
+</div>
+<div class="check-row">
+<input type="checkbox" id="group-noaa">
+<label for="group-noaa">NOAA weather</label>
+</div>
+<div class="check-row">
+<input type="checkbox" id="group-public-safety">
+<label for="group-public-safety">Public safety, receive only (sample)</label>
+</div>
+<div class="check-row">
+<input type="checkbox" id="group-uhf-itinerant">
+<label for="group-uhf-itinerant">UHF itinerant (standard channels)</label>
+</div>
+<div class="check-row">
+<input type="checkbox" id="group-gmrs-frs">
+<label for="group-gmrs-frs">GMRS and FRS (standard channels)</label>
+</div>
+<div class="check-row">
+<input type="checkbox" id="group-marine">
+<label for="group-marine">Marine VHF (standard channels)</label>
+</div>
+<div class="check-row">
+<input type="checkbox" id="group-cb">
+<label for="group-cb">CB (standard channels)</label>
+</div>
+<p>Transmit is off for the UHF itinerant, GMRS and FRS, marine VHF, and CB channels. Most amateur radios are not certified for those services, so these channels are for listening and for emergency use.</p>
+</fieldset>
+
+<label for="radius-select">How far for repeaters</label>
+<select id="radius-select">
+<option value="10">10 miles</option>
+<option value="30" selected>30 miles</option>
+<option value="50">50 miles</option>
+</select>
+<p>The distance only changes the sample repeater list in this test build.</p>
+
+<h2>Or say it in your own words</h2>
+<p>Type plain words, like "repeaters and weather", and press the button. The page ticks the matching boxes for you. This page matches plain words. It is not AI.</p>
+<label for="request-text">Type what you want</label>
+<textarea id="request-text" rows="3"></textarea>
+<p><button type="button" id="words-button">Use my words</button></p>
+<p><button type="button" id="voice-button">Speak my request</button></p>
+<p id="voice-note">Checking if voice input works in this browser.</p>
+
+<h2>Build and download</h2>
+<p id="serial-note">Checking if this browser can talk to radios over USB.</p>
+<p><button type="button" id="build-button">Build my channel list</button></p>
+<p><button type="button" id="download-button">Download CHIRP CSV</button></p>
+<p class="status" id="builder-status" role="status" aria-live="polite"></p>
+<div id="builder-results">
+<p>Your list will show here.</p>
+</div>
+</main>
+<footer>
+<p>Version 0.1.0. Date: 2026-12-05. Built 11:45 Central. TLP:WHITE.</p>
+<p>Built toward WCAG 2.2 AA. Not yet independently checked.</p>
+<p>Prototype. Standard channel sets are real. Repeater and public safety entries are sample data.</p>
+</footer>
+</body>
+</html>
