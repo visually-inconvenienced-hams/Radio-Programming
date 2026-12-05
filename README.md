@@ -1,2 +1,2 @@
 # Radio-Programming
-This is going to be used to host radio programming tools and databases that would be useful for a person with blindness, deaf/blindness, or blindness with other disabilities.
+Radio programming knowledge, tools, and databases for blind, deafblind, and low-vision amateur radio operators. Includes an accessible web radio-programming service and a resources page linking accessible software such as Accessible GD77, OpenGD77, and OpenRTX.
