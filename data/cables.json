@@ -1,1 +1,1859 @@
-{"cables":[{"id":"baofeng-2pin-usb","name":"Baofeng 2-pin USB programming cable","notes":"Often in the box with Baofeng radios. Cables with an FTDI chip work better than cheap Prolific copies. Sample data.","radioConnector":"2-pin (Kenwood style)","radioIds":["baofeng-uv-5r","baofeng-uv-82"],"usbChip":"Prolific or FTDI"},{"id":"yaesu-ct42","name":"Yaesu CT-42 programming cable","notes":"Not usually in the box. Buy the FTDI version if you can. Sample data.","radioConnector":"single pin, screws in (Yaesu style)","radioIds":["yaesu-ft-65r","yaesu-ft-4xr"],"usbChip":"FTDI"},{"id":"icom-opc478uc","name":"Icom OPC-478UC USB cable","notes":"USB chip type not verified. Sample data.","radioConnector":"2.5 mm data jack","radioIds":["icom-id-51a-plus2"],"usbChip":"not verified"},{"id":"usb-c-direct","name":"USB-C cable, plugs into the radio","notes":"The radio has its own USB-C port. A plain USB-C data cable works. Sample data.","radioConnector":"USB-C port on the radio","radioIds":["kenwood-th-d75"],"usbChip":"none, the radio is the USB device"},{"id":"anytone-usb","name":"AnyTone and DMR 2-pin USB cable","notes":"Usually in the box with DMR radios. Sample data.","radioConnector":"2-pin (Kenwood style)","radioIds":["anytone-at-d878uvii-plus","radioddity-gd-77","tyt-md-uv380"],"usbChip":"not verified"},{"id":"ftdi-2pin-generic","name":"Generic FTDI 2-pin USB cable","notes":"One good FTDI cable can program many 2-pin radios. Sample data.","radioConnector":"2-pin (Kenwood style)","radioIds":["wouxun-kg-uv9d-plus","baofeng-uv-5r","baofeng-uv-82"],"usbChip":"FTDI"}],"note":"SAMPLE DATA for layout testing. Cable facts are from general knowledge. Anything not certain is marked not verified.","sampleData":true}
+{
+  "version": "0.1.0",
+  "date": "2026-12-07",
+  "note": "Real sourced first pass, researched 2026-12-05, published 2026-12-07. Every cable carries at least one source web address. Facts that could not be sourced are marked not stated. Entries marked verified false are still being checked against sources and show UNVERIFIED on the cable list. Radio names are Make Model strings and are not yet matched to the radio catalog.",
+  "sampleData": false,
+  "cables": [
+    {
+      "id": "rt-usb-29a",
+      "name": "RT Systems USB-29A",
+      "radioConnector": "3.5mm stereo plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Alinco DJ-A10",
+        "Alinco DJ-A11",
+        "Alinco DJ-A40",
+        "Alinco DJ-A41",
+        "Alinco DJ-100",
+        "Alinco DJ-175",
+        "Alinco DJ-500",
+        "Alinco DJ-VX50",
+        "Alinco DR-03",
+        "Alinco DR-06",
+        "Alinco DR-135",
+        "Alinco DR-138",
+        "Alinco DR-235",
+        "Alinco DR-435",
+        "Alinco DR-438",
+        "Alinco DR-635",
+        "Alinco DR-735",
+        "Alinco DR-B185",
+        "Alinco DX-SR8",
+        "Icom IC-R2",
+        "Icom IC-T2",
+        "Icom IC-R5",
+        "Icom IC-R6",
+        "Icom IC-T7",
+        "Icom IC-T8",
+        "Icom IC-V8",
+        "Icom IC-R10",
+        "Icom IC-W32",
+        "Icom IC-T70",
+        "Icom IC-80",
+        "Icom IC-U80",
+        "Icom IC-V80",
+        "Icom IC-T81",
+        "Icom IC-U82",
+        "Icom IC-V82",
+        "Icom IC-V85",
+        "Icom IC-T90",
+        "Icom IC-91A",
+        "Icom IC-91AD",
+        "Icom IC-208",
+        "Icom IC-2100",
+        "Icom IC-2200",
+        "Icom IC-2300",
+        "Icom IC-2720",
+        "Icom IC-2730",
+        "Icom IC-2800",
+        "Icom IC-2820",
+        "Icom IC-V86",
+        "Icom IC-V8000",
+        "Icom IC-R8600",
+        "Icom ID-4100",
+        "Icom ID-5100",
+        "Icom ID-800",
+        "Icom ID-880",
+        "AnyTone AT-588",
+        "Jetstream JT-220",
+        "Jetstream JT-222",
+        "Luiton LT-580",
+        "Luiton LT-590",
+        "Rugged Radios RM45-U",
+        "Rugged Radios RM50-UV",
+        "Rugged Radios RM60-V",
+        "TYT TH-9000",
+        "Yaesu VR-160",
+        "Yaesu VR-500",
+        "Yaesu VR-120"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Blue cable. Not interchangeable with USB-RTS01. The guide also lists Retevis as various models with no specific models named, so no Retevis models are listed here. Yaesu VR-120 is cable only. RT Systems cables are FTDI based per the CHIRP CableGuide.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-29b",
+      "name": "RT Systems USB-29B",
+      "radioConnector": "6-pin mini-DIN",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Yaesu FT-3000",
+        "Yaesu FT-7100",
+        "Yaesu FT-7800",
+        "Yaesu FT-7900",
+        "Yaesu FT-8000",
+        "Yaesu FT-8100",
+        "Yaesu FT-8500",
+        "Yaesu FT-8800",
+        "Yaesu FT-8900"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Black cable. Not interchangeable with USB-61 or USB-K4S. CHIRP CableGuide confirms these Yaesu mobiles use a 6-pin mini-DIN plug with a TTL converter.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-29c",
+      "name": "RT Systems USB-29C",
+      "radioConnector": "4-pin modular plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Yaesu FT-90",
+        "Yaesu FT-2600"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Black cable. Not interchangeable with USB-29F.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-29f",
+      "name": "RT Systems USB-29F",
+      "radioConnector": "6-pin modular plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Yaesu FT-1500",
+        "Yaesu FT-1802",
+        "Yaesu FT-1807",
+        "Yaesu FT-1900",
+        "Yaesu FT-1907",
+        "Yaesu FT-2800",
+        "Yaesu FT-2900",
+        "Yaesu FT-2980",
+        "Yaesu FTM-7250",
+        "Yaesu FTM-3100",
+        "Yaesu FTM-3200"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Green cable. Not interchangeable with USB-29C.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-30",
+      "name": "RT Systems USB-30",
+      "radioConnector": "8-pin modular plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Jetstream JT-270M",
+        "Leixen VV-808",
+        "Leixen VV-898",
+        "Leixen VV-998S",
+        "Luiton LT-898UV",
+        "Luiton LT-925UV",
+        "SainSonic VV-898E"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Red cable with white band. Not interchangeable with USB-31, USB-A5R, USB-W5R, or USB-K5D even though those also use 8-pin modular plugs. The wiring differs per cable.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-31",
+      "name": "RT Systems USB-31",
+      "radioConnector": "8-pin modular plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Baofeng BF-9500"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Red cable with orange band. Not interchangeable with USB-30, USB-A5R, USB-W5R, or USB-K5D.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-32",
+      "name": "RT Systems USB-32",
+      "radioConnector": "USB Mini-B",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Rugged Radios ABM25",
+        "Rugged Radios RM25-WP",
+        "TYT TH-UV3R",
+        "TYT TH-7800",
+        "TYT TH-8200",
+        "TYT TH-8600",
+        "TYT TH-9800",
+        "Zastone MP-800",
+        "Alinco DR-638"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Black cable. Alinco DR-638 is also listed under USB-38 in the same guide, so the DR-638 appears under two cables. That overlap is recorded as the guide states it and should be checked before publishing.",
+      "verified": false
+    },
+    {
+      "id": "rt-usb-38",
+      "name": "RT Systems USB-38",
+      "radioConnector": "8-pin mic jack",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Alinco DR-638"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Red cable. Alinco DR-638 is also listed under USB-32 in the same guide. See the note on USB-32.",
+      "verified": false
+    },
+    {
+      "id": "rt-usb-39",
+      "name": "RT Systems USB-39",
+      "radioConnector": "6-pin modular plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Baojie BJ-9900",
+        "HYS TC-889G",
+        "HYS TC-MAUV11"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Green cable with orange band. Not interchangeable with USB-29F.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-50",
+      "name": "RT Systems USB-50",
+      "radioConnector": "8-pin modular plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Anysecu RPS-218",
+        "Anysecu TM-218",
+        "Baojie BJ-UV55",
+        "Baojie BJ-218",
+        "Baojie BJ-318",
+        "HYS TC-M10W",
+        "Luiton LT-725UV",
+        "Tokmate TM-218",
+        "Zastone Z-218"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Gray cable with blue band. Not interchangeable with USB-K5D.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-55",
+      "name": "RT Systems USB-55",
+      "radioConnector": "2.5mm stereo plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Yaesu FT-4V",
+        "Yaesu FT-4X",
+        "Yaesu FT-25",
+        "Yaesu FT-65"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Orange cable with blue band. Not interchangeable with USB-82 or USB-RTS05. The Yaesu OEM equivalent is the SCU-35, listed separately in this database.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-57a",
+      "name": "RT Systems USB-57A",
+      "radioConnector": "4-conductor 3.5mm plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Icom IC-Q7",
+        "TDXone TD-Q3",
+        "Yaesu FT-50",
+        "Yaesu FT-60",
+        "Yaesu FT-250",
+        "Yaesu VX-3",
+        "Yaesu VX-5",
+        "Yaesu VX-110",
+        "Yaesu VX-1",
+        "Yaesu VX-150",
+        "Yaesu VX-2"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Red cable. Not interchangeable with USB-57B or USB-72. CHIRP CableGuide confirms these Yaesu handhelds use a four-pin TRRS connector with a TTL converter.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-57b",
+      "name": "RT Systems USB-57B",
+      "radioConnector": "Extended 4-conductor 3.5mm plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Alinco DJ-G7",
+        "Alinco DJ-G29",
+        "Alinco DJ-V57",
+        "Alinco DJ-V17",
+        "Alinco DJ-V27",
+        "Alinco DJ-V47",
+        "Yaesu FT-270",
+        "Yaesu VX-120",
+        "Yaesu FT-277",
+        "Yaesu VX-127",
+        "Yaesu FT-70D",
+        "Yaesu VX-170",
+        "Yaesu VX-6",
+        "Yaesu VX-177",
+        "Yaesu VX-7"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Yellow cable. Can be used in place of USB-57A. The Yaesu FT-70D is also reported to ship with a USB cable in the box. See the separate FT-70D box cable entry.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-59",
+      "name": "RT Systems USB-59",
+      "radioConnector": "Unique 7-pin plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Yaesu VX-8",
+        "Yaesu VX-8D"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Blue cable. Not for the VX-8G, which uses USB-82. CHIRP CableGuide warns that the VX-8R and VX-8DR expect 3.3 volt signalling and that a 5 volt adapter could damage the radio. The CHIRP CableGuide also notes that an early version of the USB-59 was the one RT Systems cable with a CHIRP compatibility exception.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-60",
+      "name": "RT Systems USB-60",
+      "radioConnector": "6-pin DIN",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Yaesu FT-990",
+        "Yaesu FT-1000D",
+        "Yaesu FRG-100"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Blue cable. Listed as discontinued in the guide. CAT control cable. Not interchangeable with USB-69.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-61",
+      "name": "RT Systems USB-61",
+      "radioConnector": "6-pin mini-DIN",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Yaesu FT-840",
+        "Yaesu FT-890",
+        "Yaesu FT-900"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Black cable with orange band. CAT control cable. Not interchangeable with USB-29B or USB-K4S.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-62c",
+      "name": "RT Systems USB-62C",
+      "radioConnector": "8-pin mini-DIN",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Yaesu FT-100",
+        "Yaesu FT-857",
+        "Yaesu FT-857D",
+        "Yaesu FT-817",
+        "Yaesu FT-817ND",
+        "Yaesu FT-897",
+        "Yaesu FT-897D",
+        "Yaesu FT-818",
+        "Yaesu FT-450",
+        "Yaesu FT-950",
+        "Yaesu FT-2000",
+        "Yaesu FT-1000MP",
+        "Yaesu FT-DX1200",
+        "Yaesu FT-DX3000",
+        "Yaesu FT-DX5000",
+        "Yaesu FT-DX9000"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. White cable. Not interchangeable with USB-81 or USB-K5G. Works for programming with RT Software, CAT control with other software, and firmware upgrades. The guide lists FT-DX9000 Contest as a variant. It is recorded here as Yaesu FT-DX9000.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-63",
+      "name": "RT Systems USB-63",
+      "radioConnector": "DB-9 female",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Kenwood TM-D700",
+        "Kenwood TS-480",
+        "Kenwood TS-590SG",
+        "Kenwood TS-990",
+        "Kenwood TS-570",
+        "Kenwood TS-2000",
+        "Kenwood TS-870",
+        "Kenwood TS-890S",
+        "Kenwood TS-590S",
+        "Yaesu FT-450",
+        "Yaesu FT-950",
+        "Yaesu FT-2000",
+        "Yaesu FT-1000MP",
+        "Yaesu FT-DX1200",
+        "Yaesu FT-DX3000",
+        "Yaesu FT-DX5000",
+        "Yaesu FT-DX9000"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. White cable. Not interchangeable with USB-64 or USB-65. Works for programming with RT Software, CAT control, and firmware upgrades. The Kenwood TS-590S, TS-590SG, TS-890S, and TS-990 also accept a direct USB cable. See the Kenwood direct USB note in the research notes.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-64",
+      "name": "RT Systems USB-64",
+      "radioConnector": "DB-9 male",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Ten-Tec Jupiter",
+        "Ten-Tec Omni VII",
+        "Ten-Tec Orion",
+        "Ten-Tec Orion II",
+        "Yaesu FT-920"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Blue cable. CAT control cable. Not interchangeable with USB-63 or USB-65. The guide lists Ten-Tec Jupiter Models, Omni VII Models, Orion Models, Orion II Models, and Receivers. The receiver models are not named, so no receiver models are listed here.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-65",
+      "name": "RT Systems USB-65",
+      "radioConnector": "DB-9 null-modem",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Yaesu FT-847"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. White cable with orange band. Not interchangeable with USB-63 or USB-64. Do not confuse this cable with the RT Systems RT-65 sold in the Kenwood TH-D75 kit at DX Engineering. The names differ by one hyphen and the cables are unrelated.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-67",
+      "name": "RT Systems USB-67",
+      "radioConnector": "Narrow 2-pin HT mic jack plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Tera TR-500",
+        "Tera TR-505",
+        "Tera TR-590"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Green cable. Not interchangeable with USB-PX5.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-68",
+      "name": "RT Systems USB-68",
+      "radioConnector": "Special Yaesu HT connection",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Yaesu FT-1D",
+        "Yaesu FT-2D",
+        "Yaesu FT-3D"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.dxengineering.com/search/brand/rt-systems/part-type/computer-radio-interface-cables/quantity/sold-individually?srsltid=AfmBOoq4nOBSXRylgFGfNILAarm_ltnSU9lRbKMLxUC2Hv2p8HgWpQKj",
+        "https://manuals.plus/m/ffcbbbcafa2c67e4d925c56b588a41b4de01cd51a057a708a23c7917f5af2b8e",
+        "https://shopwired-business-files.s3.eu-west-1.amazonaws.com/7/226987/product-pdfs/product-6568244.pdf?v=1729767619",
+        "https://shopwired-business-files.s3.eu-west-1.amazonaws.com/7/226987/product-pdfs/product-6570277.pdf?v=1725815663"
+      ],
+      "notes": "RT Systems 2021 Product Guide describes the connector only as a special Yaesu HT connection. Yellow cable. DX Engineering describes the USB-68 as USB to Mini-B. The Yaesu OEM cable for the same radios is the SCU-19 with an 11-pin Mini IO plug, listed separately in this database. The ADMS-FT1D-U package is software only for use with the SCU-18 or SCU-19 cable that comes with the radio or a micro SD card, so no RT Systems cable purchase is required, and the RT Systems USB-68 can be used in place of the Yaesu SCU-18 and SCU-19 for programming the FT-1D and FT-2D.",
+      "verified": false
+    },
+    {
+      "id": "rt-usb-69",
+      "name": "RT Systems USB-69",
+      "radioConnector": "6-pin DIN",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Kenwood TS-450S",
+        "Kenwood TS-690S",
+        "Kenwood TS-790",
+        "Kenwood TS-850S",
+        "Kenwood TS-950S"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Yellow cable. CAT control cable. Not interchangeable with USB-60.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-70",
+      "name": "RT Systems USB-70",
+      "radioConnector": "3.5mm stereo plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "BTECH GMRS-50X1",
+        "BTECH UV-5001",
+        "BTECH UV-25X2",
+        "BTECH UV-2501+220",
+        "BTECH UV-25X4",
+        "BTECH UV-50X2",
+        "BTECH UV-2501",
+        "Hensenate MT-225D",
+        "Hensenate MT-225E",
+        "Hensenate MT-250D",
+        "Jetstream JT-2705M",
+        "Juentai JT-6188",
+        "Luiton LT-425UV",
+        "Luiton LT-588UV",
+        "Luiton LT-598UV",
+        "Luiton LT-825UV",
+        "QYT KT-780PLUS",
+        "QYT KT-7900D",
+        "QYT KT-8900",
+        "QYT KT-8900D",
+        "QYT KT-8900R",
+        "QYT KT-UV980",
+        "QYT KT-UV980PLUS",
+        "Radioddity DB25",
+        "Radioddity QB-25",
+        "Rugged Radios RM100-V",
+        "SainSonic GT-890",
+        "Socotran ST-980PLUS",
+        "Socotran ST-7900D"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Blue cable with white band. Not interchangeable with USB-29A or USB-RTS01. The guide lists Radioddity DB25. The Radioddity DB25-D also ships with its own Prolific cable, listed separately in this database.",
+      "verified": false
+    },
+    {
+      "id": "rt-usb-72",
+      "name": "RT Systems USB-72",
+      "radioConnector": "4-conductor 3.5mm plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "TalkPod TP-780",
+        "BTECH UV-2501",
+        "Juentai JT-6188",
+        "Luiton LT-825",
+        "QYT KT-8900",
+        "QYT KT-8900R",
+        "SainSonic GT-890",
+        "Zastone MP-300",
+        "Baofeng BF-9700",
+        "Baofeng BF-A58",
+        "Baofeng GT-3WP",
+        "Baofeng UV-9R",
+        "Baofeng UV-XR"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Red cable with white band. Not interchangeable with USB-57A. CONFLICT: the guide lists the Baofeng BF-9700, BF-A58, GT-3WP, UV-9R, and UV-XR under this 4-conductor 3.5mm cable, but Baofeng UK and Fleetwood Digital state that the UV-9R series and these waterproof models use a proprietary multi-pin screw-in connector and that standard plugs do not fit. Both claims are recorded in this database. The waterproof Baofeng cable is listed separately. This conflict must be resolved before publishing. The guide radio-to-cable examples also list the TalkPod TP-780 with cable 70, which conflicts with this listing.",
+      "verified": false
+    },
+    {
+      "id": "rt-usb-73",
+      "name": "RT Systems USB-73",
+      "radioConnector": "HT connector (2-pin, TYT MD-380 style)",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Baofeng DM-1701",
+        "Retevis RT-3",
+        "Retevis RT-8",
+        "Retevis RT-82",
+        "Retevis RT-84",
+        "Rugged Radios RDH-16",
+        "TYT MD-380",
+        "TYT MD-390",
+        "TYT MD-1701",
+        "TYT MD-UV380",
+        "TYT MD-UV390"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Black cable. The guide describes the connector only as HT Connector. Miklor notes that the TYT MD-380 family cable looks like a Kenwood K1 plug but is not compatible with K1 cables, because the UART chip is inside the radio. See the separate TYT MD-380 cable entry.",
+      "verified": false
+    },
+    {
+      "id": "rt-usb-74",
+      "name": "RT Systems USB-74",
+      "radioConnector": "2-pin mic plug, straight-through DMR",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "AnyTone AT-D578",
+        "AnyTone AT-D868UV",
+        "AnyTone AT-D878",
+        "BTECH DMR-6X2",
+        "BTECH DMR-6X2 Pro",
+        "Radioddity GD-77",
+        "Retevis RT-3",
+        "Retevis RT-3S",
+        "Retevis RT-8",
+        "Retevis RT-8S",
+        "Retevis RT-84",
+        "Radioddity R1",
+        "Rugged Radios RDH-16",
+        "Rugged Radios RDH-X",
+        "TYT MD-380",
+        "TYT MD-UV380",
+        "TYT MD-390",
+        "TYT MD-UV390",
+        "TYT MD-1701"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://www.instagram.com/p/DboDPwImkt4/",
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e"
+      ],
+      "notes": "The USB-74 does not have its own section in the RT Systems 2021 Product Guide text, but the guide radio-to-cable examples name cable 74 for the Retevis RT-3 and the TYT MD-380. The fuller radio list comes from a Ham Radio Outlet post about the USB-74. The DMR radios in this family use a straight-through cable because the USB UART is inside the radio. See the separate TYT and Radioddity cable entries.",
+      "verified": false
+    },
+    {
+      "id": "rt-usb-77",
+      "name": "RT Systems USB-77",
+      "radioConnector": "10-pin connection",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Yaesu FTM-100",
+        "Yaesu FTM-300DR",
+        "Yaesu FTM-400"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. The guide gives no cable color for this cable.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-81",
+      "name": "RT Systems USB-81",
+      "radioConnector": "8-pin mini-DIN",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "BTECH UV-50X3",
+        "VGC VR-6600",
+        "Yaesu FTM-350"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Red cable. Not interchangeable with USB-62C or USB-K5G. The Yaesu FTM-350 use is for firmware upgrades.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-82",
+      "name": "RT Systems USB-82",
+      "radioConnector": "2.5mm stereo plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Kenwood TH-D7A",
+        "Kenwood TH-D7G",
+        "Yaesu VX-8G"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Orange cable. Not interchangeable with USB-RTS05. Can also be used for firmware upgrades. CHIRP CableGuide confirms the TH-D7 family uses a three-pin 3/32 inch plug wired to an RS-232 port, and that the VX-8GR uses a different connection from the VX-8R and VX-8DR.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-92",
+      "name": "RT Systems USB-92",
+      "radioConnector": "Unique 12-pin mic plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Icom IC-92"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Green cable. Programming only. Not interchangeable with USB-92D. CHIRP CableGuide notes the IC-92AD uses a moisture-proof custom bayonet connection available only from Icom as the OPC-1799 with Icom RS-92 software, and that the OPC-1797 adapter will not let an OPC-478 cable work with this radio.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-92d",
+      "name": "RT Systems USB-92D",
+      "radioConnector": "Unique 12-pin mic plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Icom IC-92"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Green cable with yellow band. Data use with other software. Not interchangeable with USB-92.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-a5r",
+      "name": "RT Systems USB-A5R",
+      "radioConnector": "8-pin modular plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Midland DBR2500",
+        "AnyTone AT-5189",
+        "AnyTone AT-5888UV",
+        "AnyTone AT-5888 III",
+        "AnyTone AT-778UV",
+        "Retevis RT-95"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Red cable with yellow band. Not interchangeable with USB-W5R or USB-K5D. Can be used in place of USB-PW1.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-k4s",
+      "name": "RT Systems USB-K4S",
+      "radioConnector": "6-pin mini-DIN (as stated in the guide; see note)",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Kenwood TM-V7A",
+        "Kenwood TM-G707",
+        "Abbree AR-889G",
+        "Abbree AR-F6",
+        "Abbree AR-F8",
+        "AnyTone AT-398D",
+        "AnyTone AT-518UV",
+        "AnyTone AT-5189",
+        "AnyTone AT-588",
+        "AnyTone AT-3208",
+        "AnyTone AT-3318UVA",
+        "AnyTone AT-3318UVC",
+        "AnyTone AT-3318UVD",
+        "AnyTone AT-3318UVE",
+        "AnyTone ANILE-8R",
+        "AnyTone NSTIG-8R",
+        "AnyTone OBLTR-8R",
+        "AnyTone TERMN-8R",
+        "BTECH GMRS-V1",
+        "BTECH UV-5X3",
+        "Hensenate HT-UV5R",
+        "Hensenate HT-UV8R",
+        "Hensenate HT-UV82",
+        "HYS TC-889G",
+        "Jimtom KT-598",
+        "Jingtong JT-5988HP",
+        "Juentai JT-UV007",
+        "Juentai JT-UV6DR",
+        "Juentai JT-UV8DR",
+        "Juentai JT-UV9DR",
+        "Kenwood TH-K2",
+        "Kenwood TH-F6",
+        "Kenwood TH-F7",
+        "Kenwood TH-K20",
+        "Kenwood TH-G71"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Black cable with yellow band. Not interchangeable with USB-29B or USB-61. CONFLICT: the guide calls this a 6-pin Mini-Din cable, but many radios in its list are handhelds with Kenwood 2-pin or 2.5mm jacks, not 6-pin mini-DIN ports. The CHIRP CableGuide states that the Kenwood TH-F6A and TH-K2A use the same two-prong cable as the Baofeng UV-5R, and the guide radio-to-cable examples list the Kenwood TH-K20 and the Abbree AR-889G with cable K4Y, not K4S. The connector description or part of the radio list in the guide appears to be wrong. This entry must be checked against the current RT Systems website before publishing.",
+      "verified": false
+    },
+    {
+      "id": "rt-usb-k4y",
+      "name": "RT Systems USB-K4Y",
+      "radioConnector": "Kenwood 2-pin (2.5mm + 3.5mm)",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Luiton LT-25W",
+        "Luiton LT-316",
+        "Luiton UV-10W",
+        "Baofeng 997-S",
+        "Baofeng B-580T",
+        "Baofeng BF-3X",
+        "Baofeng BF-235",
+        "Baofeng BF-388A",
+        "Baofeng BF-530",
+        "Baofeng BF-666S",
+        "Baofeng BF-777",
+        "Baofeng BF-888",
+        "Baofeng BF-A58S",
+        "Baofeng BF-F8",
+        "Baofeng BF-F9",
+        "Baofeng BF-H6",
+        "Baofeng BF-H7",
+        "Baofeng BF-R3",
+        "Baofeng BF-S5 Plus",
+        "Baofeng BF-UVB2 Plus",
+        "Baofeng BF-UV3 Plus",
+        "Baofeng BF-V8",
+        "Baofeng BF-X3 Plus",
+        "Baofeng DAYTONA",
+        "Baofeng GT-1",
+        "Baofeng GT-3",
+        "Baofeng GT-5",
+        "Baofeng GT-5R",
+        "Baofeng UV-5R",
+        "Baofeng UV-5R+",
+        "Baofeng UV-5RA",
+        "Baofeng UV-5RC",
+        "Baofeng UV-5RE",
+        "Baofeng UV-5RCX",
+        "Baofeng UV-5R-3",
+        "Baofeng UV-5X Mate",
+        "Baofeng UV-10R",
+        "Baofeng UV-B5",
+        "Baofeng UV-B6",
+        "Baofeng UV-E5",
+        "Baofeng UV-6",
+        "Baofeng UV-6R",
+        "Baofeng UV-8D",
+        "Baofeng UV-8HX",
+        "Baofeng UV-8R",
+        "Baofeng UV-9",
+        "Baofeng UV-9+",
+        "Baofeng UV-9R Era",
+        "Baofeng UV-9R Max",
+        "Baofeng UV-F11",
+        "Baofeng UV-66",
+        "Baofeng UV-82",
+        "Baofeng UV-89",
+        "Baofeng UV-920",
+        "Baofeng UV-TEN4",
+        "Puxing PX-UV9R",
+        "Puxing PX-777",
+        "Puxing PX-888",
+        "Puxing PX-UV973",
+        "Quansheng TG-UV2",
+        "Quansheng UV-R50",
+        "Radioddity GA-510",
+        "Radioddity GS-5B",
+        "Retevis H777",
+        "Retevis RT-22",
+        "Retevis R888",
+        "Retevis RT-B6",
+        "Retevis RT-5R",
+        "Retevis RT7",
+        "Retevis RT21",
+        "Rugged Radios ABH7",
+        "Rugged Radios RH-16C",
+        "Rugged Radios RH5R-V2",
+        "Rugged Radios V-3",
+        "Rugged Radios RH-5SL",
+        "Rugged Radios RH5X-V2",
+        "SainSonic RST-567",
+        "SainSonic RST-599",
+        "Senhaix 8600",
+        "Senhaix 8800",
+        "Tonfa TF-Q5",
+        "Tonfa TF-Q7",
+        "Tonfa UV-985",
+        "TID Radio TD-H6",
+        "TDXone TD-Q3",
+        "TDXone TD-Q8",
+        "TDXone TD-Q8A",
+        "TYT TH-350",
+        "TYT TH-F5",
+        "TYT TH-UVF8D",
+        "TYT TH-UV8R",
+        "TYT TH-F8",
+        "TYT TH-UV88",
+        "TYT TH-UVF1",
+        "TYT TH-UVF9",
+        "TYT TH-UV6R",
+        "TYT TH-UVF9D",
+        "TYT TH-UV8000D",
+        "WLN KD-C1",
+        "Wouxun KG-833",
+        "Wouxun KG-UVA1X",
+        "Wouxun KG-UV1DP",
+        "Wouxun KG-UV2D",
+        "Wouxun KG-UV2Q",
+        "Wouxun KG-UV3Q",
+        "Wouxun KG-UV3D",
+        "Wouxun KG-UV3X",
+        "Wouxun KG-UV5D",
+        "Wouxun KG-UV6D",
+        "Wouxun KG-UV6X",
+        "Wouxun KG-UV7D",
+        "Wouxun KG-UV8D",
+        "Wouxun KG-UV8G",
+        "Wouxun KG-UV8H",
+        "Wouxun KG-UV8P",
+        "Wouxun KG-UV8T",
+        "Wouxun KG-UV9D",
+        "Wouxun KG-UV9G",
+        "Wouxun KG-UV9H",
+        "Wouxun KG-UV9K",
+        "Wouxun KG-UV9P",
+        "Wouxun KG-UV9T Plus",
+        "Zastone ZT-889G",
+        "Zastone ZT-A19",
+        "Zastone ZT-X6",
+        "Abbree AR-889G",
+        "Kenwood TH-K20"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Gray cable. This is the shared Kenwood 2-pin cable used by most Chinese handheld brands and by the Baofeng UV-5R family. The guide also lists Leixen as various models with no specific models named, so no Leixen models are listed here. The Abbree AR-889G and Kenwood TH-K20 come from the guide radio-to-cable examples, which name cable K4Y for both. The TH-K20 also appears in the guide USB-K4S list. See the conflict note on USB-K4S.",
+      "verified": false
+    },
+    {
+      "id": "rt-usb-k5d",
+      "name": "RT Systems USB-K5D",
+      "radioConnector": "8-pin modular plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Kenwood TM-271",
+        "Kenwood TM-281",
+        "Kenwood TM-471"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Gray cable. Not interchangeable with USB-50, USB-A5R, USB-W5R, or USB-PW1. The Kenwood OEM equivalent is the KPG-46U, listed separately in this database.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-k5g",
+      "name": "RT Systems USB-K5G",
+      "radioConnector": "8-pin mini-DIN",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Kenwood TM-V71",
+        "Kenwood TM-D710",
+        "Kenwood TM-D710G"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Gray cable. Not interchangeable with USB-62C or USB-81. CHIRP CableGuide confirms the TM-D710 and TM-V71A use an RS-232 cable (Kenwood PG-5G) into an 8-pin Mini-DIN PC port with no level converter required.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-pw1",
+      "name": "RT Systems USB-PW1",
+      "radioConnector": "8-pin modular plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Powerwerx DB-750X"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Red cable. Not interchangeable with USB-71, USB-K5D, or USB-W5R. Can be used in place of USB-A5R.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-rts01",
+      "name": "RT Systems USB-RTS01",
+      "radioConnector": "3.5mm stereo plug (CI-V)",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Icom IC-R75",
+        "Icom IC-78",
+        "Icom IC-703",
+        "Icom IC-706MKII",
+        "Icom IC-718",
+        "Icom IC-735",
+        "Icom IC-746",
+        "Icom IC-746PRO",
+        "Icom IC-756PROIII",
+        "Icom IC-7000",
+        "Icom IC-7100",
+        "Icom IC-7200",
+        "Icom IC-7410",
+        "Icom IC-7600",
+        "Icom IC-7700",
+        "Icom IC-7800",
+        "Icom IC-R8500",
+        "Icom IC-9100"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Black cable. Not interchangeable with USB-29A. Works for programming with RT Software, CAT control, and firmware upgrades. The guide adds any radio that uses the Icom CT-17.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-rts05",
+      "name": "RT Systems USB-RTS05",
+      "radioConnector": "2.5mm plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Icom IC-80",
+        "Icom IC-2820",
+        "Icom ID-31",
+        "Icom ID-31PLUS",
+        "Icom ID-51",
+        "Icom ID-51PLUS",
+        "Icom ID-51PLUS2",
+        "Icom ID-880",
+        "Icom ID-5100"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Orange cable with black band. Not interchangeable with USB-82. Can also be used for firmware upgrades. Icom OEM cables for the ID-51 and ID-5100 families are listed separately in this database.",
+      "verified": true
+    },
+    {
+      "id": "rt-usb-w5r",
+      "name": "RT Systems USB-W5R",
+      "radioConnector": "8-pin modular plug",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Wouxun KG-1000G",
+        "Wouxun KG-UV920P",
+        "Wouxun KG-UV920R",
+        "Wouxun KG-UV950P",
+        "Wouxun KG-UV960P",
+        "Wouxun KG-UV970P",
+        "Wouxun KG-UV980H",
+        "Wouxun KG-UV980 Plus",
+        "Wouxun KG-UVR5"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41"
+      ],
+      "notes": "RT Systems 2021 Product Guide. Red cable with black band. Not interchangeable with USB-A5R, USB-K5D, or USB-PW1.",
+      "verified": true
+    },
+    {
+      "id": "rt-rt-49",
+      "name": "RT Systems RT-49",
+      "radioConnector": "USB Micro-B",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Icom ID-52A",
+        "Icom IC-705",
+        "Icom IC-R30",
+        "Kenwood TH-D74"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/m/e6a6d72dac03520f474c0b7de279ffe8c344c7ac49fa6cf82d905866d83a444e",
+        "https://www.dxengineering.com/search/brand/rt-systems/part-type/computer-radio-interface-cables/quantity/sold-individually?srsltid=AfmBOoq4nOBSXRylgFGfNILAarm_ltnSU9lRbKMLxUC2Hv2p8HgWpQKj"
+      ],
+      "notes": "The RT Systems 2021 Product Guide lists the RT-49 as a USB-A to Micro B cable, 6 feet, black. DX Engineering sells RT Systems kits containing the RT-49 for the Icom ID-52A, IC-705, and IC-R30 and the Kenwood TH-D74. These radios are USB devices themselves, so this is a plain USB cable with no serial chip in the cable. The chip field is marked not stated because the cable has no USB-serial chip to name. The guide also lists the RT-41 and RT-42 as USB-A to Mini B cables. Their radio mappings were not verified in this pass, so they are not separate entries yet.",
+      "verified": false
+    },
+    {
+      "id": "rt-rt-65-thd75",
+      "name": "RT Systems RT-65 (Kenwood TH-D75 kit cable)",
+      "radioConnector": "USB-C",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Kenwood TH-D75"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://www.dxengineering.com/search/part-type/application-software/brand/rt-systems/application-software-type/programming-cloning/compatible-radio-manufacturer/kenwood/operating-systems-supported/windows-8",
+        "https://www.manualowl.com/m/Kenwood/TH-D75/Manual/726626?page=104"
+      ],
+      "notes": "DX Engineering lists the RT-65 cable in its RT Systems programming kit for the Kenwood TH-D75A. The TH-D75 manual states that the radio connects to a PC with a commercially available USB Type-C cable, so the RT-65 is treated here as a USB-C cable. The exact connector on the RT-65 itself was not stated in the sources read, so this should be confirmed. Do not confuse the RT-65 with the RT Systems USB-65, a DB-9 null-modem cable for the Yaesu FT-847.",
+      "verified": true
+    },
+    {
+      "id": "icom-opc-478uc",
+      "name": "Icom OPC-478UC",
+      "radioConnector": "3.5mm stereo plug",
+      "usbChip": "Prolific",
+      "radioIds": [
+        "Icom IC-208H",
+        "Icom IC-2200H",
+        "Icom IC-2725E",
+        "Icom IC-2820H",
+        "Icom IC-80AD",
+        "Icom IC-V8",
+        "Icom IC-V80",
+        "Icom IC-V82",
+        "Icom IC-V85",
+        "Icom IC-V8000",
+        "Icom IC-T70A",
+        "Icom IC-T90A",
+        "Icom IC-U82",
+        "Icom IC-R5",
+        "Icom IC-R6",
+        "Icom IC-RX7",
+        "Icom ID-880H",
+        "Icom ID-31A",
+        "Icom ID-31E",
+        "Icom ID-51A",
+        "Icom ID-51E",
+        "Icom IC-2730",
+        "Icom IC-2300H"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://www.ameradio.com/product/icom-opc-478uc-1-8591/",
+        "https://satellitephonestore.com/catalog/sale/details/icom-opc478uc",
+        "https://www.eham.net/reviews/view-product?id=8545",
+        "https://www.mail-archive.com/plug-discuss@lists.plug.phoenix.az.us/msg07290.html"
+      ],
+      "notes": "Icom OEM USB programming cable. Uses a Prolific PL-2303X chip programmed with custom Icom USB IDs, so it needs the Icom driver rather than a generic Prolific driver. Two versions exist, unmarked and the OPC-478UC-1, and their drivers are not interchangeable. Ameradio notes a newer OPC-478UD is available. Some models also need the OPC-2144 plug adapter with this cable. The RT Systems USB-29A covers many of the same radios with an FTDI chip.",
+      "verified": true
+    },
+    {
+      "id": "icom-opc-2350lu",
+      "name": "Icom OPC-2350LU",
+      "radioConnector": "USB Mini-B (data cable kit)",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Icom IC-7100",
+        "Icom ID-5100",
+        "Icom ID-51E",
+        "Icom ID-51PLUS2",
+        "Icom IC-9700",
+        "Icom ID-52E",
+        "Icom ID-4100",
+        "Icom ID-51A"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://www.wimo.com/en/opc-2350lu",
+        "https://www.dxengineering.com/search/brand/icom/price-range/50-100",
+        "https://manuals.plus/m/24930c0465eb0c6c7fde1c05171c0af4cd2b296054b0f2666d885419687c62b8"
+      ],
+      "notes": "Icom data cable kit. The kit contains a MicroUSB-to-MiniUSB cable, a USB-A-to-MiniUSB cable (OPC-1637), and a 2.5mm-to-MiniUSB cable. The Icom CS-51PLUS manual states the OPC-2350LU is sold separately. The chip type is not stated in the sources read. These radios present USB themselves, so the cables in the kit are plain USB cables.",
+      "verified": true
+    },
+    {
+      "id": "icom-opc-2218lu",
+      "name": "Icom OPC-2218LU",
+      "radioConnector": "USB Mini-B + 2.5mm stereo",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Icom ID-31A",
+        "Icom ID-5100A",
+        "Icom ID-51A",
+        "Icom ID-51PLUS",
+        "Icom ID-51PLUS2"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://www.dxengineering.com/search/brand/icom/price-range/50-100",
+        "https://manuals.plus/m/24930c0465eb0c6c7fde1c05171c0af4cd2b296054b0f2666d885419687c62b8"
+      ],
+      "notes": "Icom USB cable pair: a USB-A to USB Mini cable and a stereo 2.5mm cable. The Icom CS-51PLUS manual lists it for the ID-51 family and states it is sold separately. The chip type is not stated in the sources read.",
+      "verified": true
+    },
+    {
+      "id": "icom-usb-b",
+      "name": "Standard USB A-to-B cable (Icom IC-7300)",
+      "radioConnector": "USB-B",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Icom IC-7300"
+      ],
+      "oftenIncludedInBox": "not stated",
+      "sourceUrls": [
+        "https://eathealthy365.com/which-icom-software-works-with-your-radio/",
+        "https://www.dxengineering.com/search/brand/icom/price-range/50-100"
+      ],
+      "notes": "The IC-7300 connects to a PC with a standard USB A-to-B cable. The radio is a USB device, so the cable has no USB-serial chip. Whether a cable is included in the box was not stated in the sources read.",
+      "verified": true
+    },
+    {
+      "id": "icom-usb-microb",
+      "name": "Standard USB Micro-B cable (Icom IC-705, ID-52A)",
+      "radioConnector": "USB Micro-B",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Icom IC-705",
+        "Icom ID-52A"
+      ],
+      "oftenIncludedInBox": "not stated",
+      "sourceUrls": [
+        "https://eathealthy365.com/which-icom-software-works-with-your-radio/",
+        "https://www.dxengineering.com/search/brand/icom/price-range/50-100"
+      ],
+      "notes": "The IC-705 and ID-52A connect to a PC with a standard USB Micro-B cable, or by Bluetooth. The radios are USB devices, so the cable has no USB-serial chip. Whether a cable is included in the box was not stated in the sources read. RT Systems sells the RT-49 USB-A to Micro B cable for these radios.",
+      "verified": true
+    },
+    {
+      "id": "yaesu-scu-19",
+      "name": "Yaesu SCU-19",
+      "radioConnector": "11-pin Mini IO",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Yaesu FT-1D",
+        "Yaesu FT-2D",
+        "Yaesu FT-3D",
+        "Yaesu FT-5D"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://bluemax49ers.com/product-explorer/yaesu-ft-3d-usb-ftdi-programming-cable-scu-19-6-ft/",
+        "https://www.dxengineering.com/search/product-line/yaesu-interface-cables"
+      ],
+      "notes": "Yaesu OEM programming cable for the FT-1D, FT-2D, FT-3D, and FT-5D family, including the DE and DR variants. The chip in the Yaesu OEM cable is not stated in the sources read. BlueMax49ers sells an SCU-19 equivalent built with an FTDI FT232RL chip. The RT Systems USB-68 covers the FT-1D, FT-2D, and FT-3D.",
+      "verified": true
+    },
+    {
+      "id": "yaesu-scu-35",
+      "name": "Yaesu SCU-35",
+      "radioConnector": "2.5mm TRS (MIC jack)",
+      "usbChip": "Prolific",
+      "radioIds": [
+        "Yaesu FT-4V",
+        "Yaesu FT-4X",
+        "Yaesu FT-25",
+        "Yaesu FT-65"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41",
+        "https://www.dxengineering.com/search/product-line/yaesu-interface-cables",
+        "https://www.whollyoutdoor.com/ham/programming-your-radio/"
+      ],
+      "notes": "Yaesu OEM programming cable. The CHIRP CableGuide states the SCU-35 is a USB-to-serial cable with a Prolific PL2303 chip, using 3.3 volt levels and a 2.5mm TRS plug into the radio MIC jack. DX Engineering lists the SCU-59 as the programming cable for the FT-65R, FT-25R, FT-4VR, and FT-4XR, so both part numbers appear for the same radios. The SCU-36 is the cloning cable for the same radios. The RT Systems USB-55 covers the same radios with an FTDI chip.",
+      "verified": true
+    },
+    {
+      "id": "yaesu-ft70d-box-cable",
+      "name": "Yaesu FT-70D supplied USB cable (in box)",
+      "radioConnector": "USB (type not stated)",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Yaesu FT-70D"
+      ],
+      "oftenIncludedInBox": true,
+      "sourceUrls": [
+        "https://www.whollyoutdoor.com/ham/programming-your-radio/"
+      ],
+      "notes": "WhollyOutdoor states the FT-70DR uses the USB cable supplied in the box with the ADMS-10 software. The connector type and chip are not stated. The RT Systems USB-57B also covers the FT-70D.",
+      "verified": true
+    },
+    {
+      "id": "kenwood-kpg-22u",
+      "name": "Kenwood KPG-22U",
+      "radioConnector": "Kenwood 2-pin (2.5mm + 3.5mm)",
+      "usbChip": "CP210x",
+      "radioIds": [
+        "Kenwood TH-K20A",
+        "Kenwood TH-K20E",
+        "Kenwood TH-K40A",
+        "Kenwood TH-K40E"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://www.kenwood.com/i/products/info/amateur/vcp_e.html",
+        "https://KENWOOD.COM/sg/com/lfr/tk-3701d_pmr446/accessories.html"
+      ],
+      "notes": "Kenwood OEM USB programming cable with the twin-jack Kenwood 2-pin plug. Kenwood lists the KPG-22U under its Silicon Labs CP210x virtual COM port driver downloads. The full model list for this cable was not captured in this pass. The RT Systems USB-K4Y covers the TH-K20 per the RT Systems guide examples.",
+      "verified": true
+    },
+    {
+      "id": "kenwood-kpg-46u",
+      "name": "Kenwood KPG-46U",
+      "radioConnector": "8-pin modular (RJ45 mic socket)",
+      "usbChip": "CP210x",
+      "radioIds": [
+        "Kenwood TM-271",
+        "Kenwood TM-281",
+        "Kenwood TK-7150",
+        "Kenwood TK-7160",
+        "Kenwood TK-7180",
+        "Kenwood TK-760",
+        "Kenwood TK-762",
+        "Kenwood TK-768",
+        "Kenwood TK-780",
+        "Kenwood TK-785",
+        "Kenwood TK-8150",
+        "Kenwood TK-8160",
+        "Kenwood TK-8180",
+        "Kenwood TK-860",
+        "Kenwood TK-862",
+        "Kenwood TK-863",
+        "Kenwood TK-868",
+        "Kenwood TK-880",
+        "Kenwood TK-885",
+        "Kenwood TK-980",
+        "Kenwood TK-981",
+        "Kenwood TKR-730",
+        "Kenwood TKR-740",
+        "Kenwood TKR-750",
+        "Kenwood TKR-830",
+        "Kenwood TKR-850",
+        "Kenwood TM-261A",
+        "Kenwood TM-271A",
+        "Kenwood TM-461A",
+        "Kenwood TM-471A",
+        "Kenwood NX-700",
+        "Kenwood NX-800",
+        "Kenwood NX-900"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://www.dxengineering.com/parts/kwd-kpg-46u",
+        "https://2wayradioparts.com/products/kwd8usb"
+      ],
+      "notes": "Kenwood OEM USB programming cable that plugs into the 8-pin modular microphone socket on Kenwood mobiles. DX Engineering lists it for the TM-271 and TM-281. 2WayRadioParts lists the TK and NX commercial mobiles and repeaters. Kenwood lists the KPG-46U family under its Silicon Labs CP210x virtual COM port driver downloads. The RT Systems USB-K5D covers the TM-271, TM-281, and TM-471.",
+      "verified": true
+    },
+    {
+      "id": "kenwood-usb-c",
+      "name": "Standard USB-C cable (Kenwood TH-D75)",
+      "radioConnector": "USB-C",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Kenwood TH-D75"
+      ],
+      "oftenIncludedInBox": "not stated",
+      "sourceUrls": [
+        "https://www.manualowl.com/m/Kenwood/TH-D75/Manual/726626?page=104",
+        "https://www.k0tfu.org/handheld-ham-radio-buyers-guide/kenwood/th-d75"
+      ],
+      "notes": "The TH-D75 manual states the radio connects to a PC with a commercially available USB Type-C cable and operates as a USB 2.0 device. The manual warns to install the virtual COM port driver before connecting the cable, or the wrong driver will be installed. The cable has no USB-serial chip because the radio is the USB device. Whether a cable is included in the box was not stated in the sources read. RT Systems sells the RT-65 cable in its TH-D75 kit.",
+      "verified": true
+    },
+    {
+      "id": "kenwood-usb-microb",
+      "name": "Standard USB Micro-B cable (Kenwood TH-D74)",
+      "radioConnector": "USB Micro-B",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Kenwood TH-D74"
+      ],
+      "oftenIncludedInBox": "not stated",
+      "sourceUrls": [
+        "https://www.k0tfu.org/handheld-ham-radio-buyers-guide/kenwood/th-d75",
+        "https://www.dxengineering.com/search/brand/rt-systems/part-type/computer-radio-interface-cables/quantity/sold-individually?srsltid=AfmBOoq4nOBSXRylgFGfNILAarm_ltnSU9lRbKMLxUC2Hv2p8HgWpQKj"
+      ],
+      "notes": "The TH-D74 connects to a PC with a USB-A to Micro USB-B cable. K0TFU notes the D74 micro-USB port is data only, unlike the D75 USB-C port which also charges. The cable has no USB-serial chip because the radio is the USB device. Whether a cable is included in the box was not stated in the sources read. RT Systems sells the RT-49 cable for this radio.",
+      "verified": true
+    },
+    {
+      "id": "anytone-pc04",
+      "name": "AnyTone PC-04",
+      "radioConnector": "USB (type not stated)",
+      "usbChip": "not stated",
+      "radioIds": [
+        "AnyTone AT-D878UVII Plus"
+      ],
+      "oftenIncludedInBox": true,
+      "sourceUrls": [
+        "https://www.hamradio.com/detail.cfm?pid=H0-017518"
+      ],
+      "notes": "AnyTone PC-04 USB programming cable, included in the box with the AT-D878UVII Plus per the Ham Radio Outlet listing. The chip type and connector type are not stated in the sources read. CHIRP does not support the AT-D878UV family. AnyTone CPS software is used instead.",
+      "verified": true
+    },
+    {
+      "id": "anytone-d868-d878-box-cable",
+      "name": "AnyTone AT-D868UV / AT-D878UV supplied USB programming cable (in box)",
+      "radioConnector": "USB (type not stated)",
+      "usbChip": "not stated",
+      "radioIds": [
+        "AnyTone AT-D868UV",
+        "AnyTone AT-D878UV"
+      ],
+      "oftenIncludedInBox": true,
+      "sourceUrls": [
+        "https://www.va2pv.com/wp-content/uploads/2019/07/QST_AnyTone_AT-D878UV_review_VA2PV_July_2019.pdf",
+        "https://www.walkytalkyshop.com/product/anytone-at-d878uv-update-of-d868uv-digital-dmr-radio/"
+      ],
+      "notes": "The AT-D868UV and AT-D878UV ship with a USB programming cable in the package, per retailer listings and the QST review of the AT-D878UV. The chip type and connector type are not stated in the sources read. CHIRP does not support these radios. AnyTone CPS software is used instead. The RT Systems USB-74 also lists the AT-D868UV and AT-D878.",
+      "verified": true
+    },
+    {
+      "id": "wouxun-pco-001",
+      "name": "Wouxun PCO-001",
+      "radioConnector": "Kenwood 2-pin (2.5mm + 3.5mm)",
+      "usbChip": "CP210x",
+      "radioIds": [
+        "Wouxun KG-805G",
+        "Wouxun KG-805M",
+        "Wouxun KG-824B",
+        "Wouxun KG-826B",
+        "Wouxun KG-905G",
+        "Wouxun KG-935G",
+        "Wouxun KG-935G Plus",
+        "Wouxun KG-935H",
+        "Wouxun KG-D901",
+        "Wouxun KG-Q10G",
+        "Wouxun KG-Q10H",
+        "Wouxun KG-S65G",
+        "Wouxun KG-S72C",
+        "Wouxun KG-S74A",
+        "Wouxun KG-S84B",
+        "Wouxun KG-S86B",
+        "Wouxun KG-S88G",
+        "Wouxun KG-S88G Plus",
+        "Wouxun KG-UVD1P",
+        "Wouxun KG-UV6D",
+        "Wouxun KG-UV6D Pro",
+        "Wouxun KG-UV8D",
+        "Wouxun KG-UV8D Plus",
+        "Wouxun KG-UV8E",
+        "Wouxun KG-UV8H",
+        "Wouxun KG-UV9D",
+        "Wouxun KG-UV9D Plus",
+        "Wouxun KG-UV9D MATE",
+        "Wouxun KG-UV9P",
+        "Wouxun KG-UV899"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://www.buytwowayradios.com/wouxun-pco-001.html?p=3"
+      ],
+      "notes": "Wouxun OEM USB programming cable, also sold as the PCO-009. BuyTwoWayRadios provides a CP210x driver download for this cable, which identifies the chip as Silicon Labs CP210x. Sold separately. The RT Systems USB-K4Y covers many of the same Wouxun handhelds with an FTDI chip. Wouxun mobiles such as the KG-1000G use the RT Systems USB-W5R instead.",
+      "verified": true
+    },
+    {
+      "id": "tyt-md380-cable",
+      "name": "TYT MD-380 family programming cable",
+      "radioConnector": "2-pin (looks like Kenwood K1, not compatible)",
+      "usbChip": "not stated",
+      "radioIds": [
+        "TYT MD-380",
+        "TYT MD-UV380",
+        "TYT MD-390",
+        "TYT MD-UV390",
+        "TYT MD-2017"
+      ],
+      "oftenIncludedInBox": true,
+      "sourceUrls": [
+        "https://www.miklor.com/MD380/380-Drivers.html",
+        "http://miklor.com/COM/Review_UV380.php",
+        "https://evoham.com/tyt-md-uv380-review/",
+        "https://manuals.plus/asin/B0C6XQ9Y1X.pdf",
+        "https://www.radioddity.com/products/tyt-md-380-vhf-dmr-programming-cable",
+        "https://3fs.net.au/tyt-md-uv380g-review/"
+      ],
+      "notes": "Miklor states this cable looks like a Kenwood K1 plug but is not compatible with K1 cables, because the UART chip is inside the radio and the cable is straight-through with no special drivers needed. The chip field is marked not stated because there is no USB-serial chip in the cable to name. The TYT MD-UV380 user manual package contents list includes one programming cable (USB), so the cable is included in the standard package, while retail packages can vary. The RT Systems USB-73 and USB-74 also cover these radios.",
+      "verified": true
+    },
+    {
+      "id": "tyt-md9600-cable",
+      "name": "TYT MD-9600 programming cable (TYT-PROG-9600)",
+      "radioConnector": "USB Mini-B (straight-through)",
+      "usbChip": "not stated",
+      "radioIds": [
+        "TYT MD-9600",
+        "Retevis RT-90"
+      ],
+      "oftenIncludedInBox": true,
+      "sourceUrls": [
+        "https://www.miklor.com/COM/Review_MD9600.php",
+        "http://keyandcarrier.com/equipment/tyt-md9600/",
+        "https://manuals.plus/ae/1005005515212446.pdf",
+        "https://manuals.plus/asin/B07JJWKPCF",
+        "https://www.radioddity.com/collections/all/products/tyt-md-9600-open-box"
+      ],
+      "notes": "Miklor states the MD-9600 uses a standard straight-through USB to mini-USB cable with the UART inside the radio and no special drivers. The chip field is marked not stated because there is no USB-serial chip in the cable to name. The TYT MD-9600 user manual package contents list includes one programming cable and the MD-9600 GPS manual \"What's in the Box\" list also includes a programming cable, so the cable is included in the standard package, while at least one retailer sells it as a bundle add-on, so retail packages vary. The Retevis RT-90 is the same radio sold under the Retevis name.",
+      "verified": true
+    },
+    {
+      "id": "radioddity-pc001",
+      "name": "Radioddity PC001",
+      "radioConnector": "Kenwood 2-pin (K1)",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Radioddity R1",
+        "Radioddity R2",
+        "Radioddity GA-2S",
+        "Radioddity GA-5S",
+        "Radioddity GA-510",
+        "Radioddity GS-5B",
+        "Radioddity FS-T3",
+        "Radioddity GM-30",
+        "Radioddity GM-N1",
+        "Radioddity MU-5",
+        "Radioddity GA-5E",
+        "Radioddity GT-82",
+        "Radioddity GC-5",
+        "Radioddity GD-88",
+        "Radioddity DB25-D"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://www.radioddity.com/collections/accessories/products/radioddity-pc001-ftdi-usb-programming-cable-work-with-baofeng-radioddity-kenwood-tyt"
+      ],
+      "notes": "Radioddity states the PC001 uses a genuine FTDI chip with the K1 2-pin plug and fits Radioddity, Baofeng, Kenwood, and TYT radios. Radioddity warns that this cable does not work with most DMR radios. Sold separately.",
+      "verified": true
+    },
+    {
+      "id": "radioddity-gd77-cable",
+      "name": "Radioddity GD-77 programming cable (in box)",
+      "radioConnector": "2-pin (GD-77 style)",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Radioddity GD-77"
+      ],
+      "oftenIncludedInBox": true,
+      "sourceUrls": [
+        "https://www.radioddity.com/products/gd-77-dmr-radio-programming-cable-waterproof-speaker-mic",
+        "https://jackson-1.s3.amazonaws.com/Radioddity%20DMR%20Programming%20Tips%20%5BEN%2BDE%5D.pdf"
+      ],
+      "notes": "Radioddity states the GD-77 package includes the programming cable. The Radioddity DMR programming tips document states the GD-77 uses the same cable as the GD-77S, MD-380, and MD-390, and that it is plug-and-play. The chip type is not stated. Radioddity lists the GD-77 as discontinued. The RT Systems USB-74 also covers the GD-77.",
+      "verified": true
+    },
+    {
+      "id": "radioddity-db25d-cable",
+      "name": "Radioddity DB25-D supplied programming cable (in box)",
+      "radioConnector": "Kenwood 2-pin style (2.5mm + 3.5mm TRS, SP/MIC jack)",
+      "usbChip": "Prolific",
+      "radioIds": [
+        "Radioddity DB25-D"
+      ],
+      "oftenIncludedInBox": true,
+      "sourceUrls": [
+        "https://radioddity.s3.amazonaws.com/2021-09-13%20Radioddity%20Addendum%20to%20DB25-D%20manual%20V1.1.pdf?ref=6pc3qx922nga",
+        "https://acceptdefaults.com/2022/07/24/setting-up-dmr-on-radioddity-db25-d/"
+      ],
+      "notes": "The Radioddity DB25-D manual addendum states the supplied cable uses a Prolific PL2303 chip and plugs into the SP/MIC jack with a K1-style 2.5mm and 3.5mm TRS pair. The cable is included with the radio. The RT Systems USB-70 also lists the Radioddity DB25.",
+      "verified": true
+    },
+    {
+      "id": "retevis-rt3s-cable",
+      "name": "Retevis RT-3S programming cable",
+      "radioConnector": "K-plug 2-pin (DMR)",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Retevis RT-3S"
+      ],
+      "oftenIncludedInBox": "not stated",
+      "sourceUrls": [
+        "https://baofengbftech.com/collections/programming-cable",
+        "https://raw.githubusercontent.com/ec1oud/dmrconfig/master/radio.c"
+      ],
+      "notes": "Fleetwood Digital lists a K-plug DMR cable for the RT-3S. The dmrconfig source code identifies the RT-3S as a member of the TYT MD-UV390 family, which uses the straight-through DMR cable style. The chip type and box inclusion are not stated in the sources read. The RT Systems USB-74 also lists the RT-3S.",
+      "verified": true
+    },
+    {
+      "id": "ailunce-hd1-cable",
+      "name": "Retevis Ailunce HD1 programming cable",
+      "radioConnector": "Multi-pin waterproof",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Ailunce HD1",
+        "Ailunce HD2",
+        "Retevis RT29",
+        "Ailunce HA1UV",
+        "Ailunce HA2"
+      ],
+      "oftenIncludedInBox": "not stated",
+      "sourceUrls": [
+        "https://baofengbftech.com/collections/programming-cable",
+        "https://www.darkclearskies.co.uk/collections/retevis-ham-radios"
+      ],
+      "notes": "Fleetwood Digital lists a multi-pin waterproof programming cable for the Ailunce HD1 and HD2 and related Retevis models. The chip type and box inclusion are not stated in the sources read.",
+      "verified": true
+    },
+    {
+      "id": "alinco-erw-7",
+      "name": "Alinco ERW-7",
+      "radioConnector": "USB (type not stated)",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Alinco DJ-X11",
+        "Alinco DJ-X30",
+        "Alinco DJ-X7",
+        "Alinco DJ-G46T",
+        "Alinco DR-03",
+        "Alinco DR-06",
+        "Alinco DR-135",
+        "Alinco DR-235",
+        "Alinco DR-435",
+        "Alinco DR-635",
+        "Alinco DR-735"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://www.dxengineering.com/search/brand/alinco/department/cable-and-connectors?srsltid=AfmBOorZtX7QoqP5sSkxxp7vxEUkSlL4Mupb5qnawEYeHSWVNf2oieG8"
+      ],
+      "notes": "Alinco OEM USB programming cable per DX Engineering listings. The CHIRP CableGuide states Alinco radios use a three-pin 1/8 inch plug identical to the Icom OPC-478 cable. The chip type is not stated in the sources read. The RT Systems USB-29A covers many of the same Alinco radios.",
+      "verified": true
+    },
+    {
+      "id": "alinco-erw-8",
+      "name": "Alinco ERW-8",
+      "radioConnector": "USB (type not stated)",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Alinco DJ-X11T",
+        "Alinco DJ-FX45"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://www.dxengineering.com/search/brand/alinco/department/cable-and-connectors?srsltid=AfmBOorZtX7QoqP5sSkxxp7vxEUkSlL4Mupb5qnawEYeHSWVNf2oieG8"
+      ],
+      "notes": "Alinco OEM USB programming cable per DX Engineering listings. The chip type is not stated in the sources read.",
+      "verified": true
+    },
+    {
+      "id": "alinco-erw-12",
+      "name": "Alinco ERW-12",
+      "radioConnector": "USB (type not stated)",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Alinco DR-638"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://www.dxengineering.com/search/brand/alinco/department/cable-and-connectors?srsltid=AfmBOorZtX7QoqP5sSkxxp7vxEUkSlL4Mupb5qnawEYeHSWVNf2oieG8"
+      ],
+      "notes": "Alinco OEM USB programming cable for the DR-638 per DX Engineering listings. The chip type is not stated in the sources read. The RT Systems guide lists the DR-638 under both the USB-32 and the USB-38.",
+      "verified": true
+    },
+    {
+      "id": "alinco-erw-13",
+      "name": "Alinco ERW-13",
+      "radioConnector": "USB (type not stated)",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Alinco DJ-MD40T"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://www.dxengineering.com/search/brand/alinco/department/cable-and-connectors?srsltid=AfmBOorZtX7QoqP5sSkxxp7vxEUkSlL4Mupb5qnawEYeHSWVNf2oieG8"
+      ],
+      "notes": "Alinco OEM USB programming cable for the DJ-MD40T per DX Engineering listings. The chip type is not stated in the sources read.",
+      "verified": true
+    },
+    {
+      "id": "alinco-erw-22b",
+      "name": "Alinco ERW-22B",
+      "radioConnector": "3.5mm + 2.5mm moulded pair",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Alinco DJ-W70HT"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://www.dxengineering.com/search/brand/alinco/department/cable-and-connectors?srsltid=AfmBOorZtX7QoqP5sSkxxp7vxEUkSlL4Mupb5qnawEYeHSWVNf2oieG8"
+      ],
+      "notes": "Alinco OEM USB-A programming cable with a moulded 3.5mm and 2.5mm pair for the DJ-W70HT per DX Engineering listings. The chip type is not stated in the sources read.",
+      "verified": true
+    },
+    {
+      "id": "alinco-erw-4c",
+      "name": "Alinco ERW-4C",
+      "radioConnector": "Serial DB9 (legacy, not USB)",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Alinco DJ-X11",
+        "Alinco DJ-X30",
+        "Alinco DJ-X7",
+        "Alinco DR-03",
+        "Alinco DR-06",
+        "Alinco DR-135",
+        "Alinco DR-235",
+        "Alinco DR-435",
+        "Alinco DR-635"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://www.dxengineering.com/search/brand/alinco/department/cable-and-connectors?srsltid=AfmBOorZtX7QoqP5sSkxxp7vxEUkSlL4Mupb5qnawEYeHSWVNf2oieG8"
+      ],
+      "notes": "Alinco legacy serial DB9 programming cable, the serial version of the ERW-7, per DX Engineering listings. It has no USB chip. A modern PC needs a USB-to-serial adapter to use it. The Alinco EDS-11 is a radio-to-radio cloning cable for the DJ-G7 and DJ-V17T, DJ-V27T, and DJ-V47. It is not a PC programming cable and is not a separate entry.",
+      "verified": true
+    },
+    {
+      "id": "btech-pc03",
+      "name": "BTECH PC03",
+      "radioConnector": "Kenwood 2-pin (K1)",
+      "usbChip": "FTDI",
+      "radioIds": [
+        "Baofeng BF-F8HP PRO",
+        "Baofeng BF-F8HP",
+        "Baofeng UV-5R",
+        "Baofeng UV-32",
+        "Baofeng UV-17R",
+        "Baofeng UV-10R",
+        "Baofeng UV-82",
+        "Baofeng UV-82L",
+        "Baofeng UV-82HP",
+        "Baofeng UV-82C",
+        "BTECH UV-5X3",
+        "BTECH GMRS-V2",
+        "BTECH MURS-V2",
+        "BTECH FRS-B1",
+        "BTECH FRS-A1",
+        "Kenwood TH-F6",
+        "Kenwood TK-2000",
+        "Kenwood TK-3000",
+        "Retevis RT-29",
+        "Retevis H-777",
+        "Retevis RT-5R",
+        "Retevis RT-5RV",
+        "Retevis RT-B6",
+        "Retevis R888s Plus",
+        "Retevis RT-6S",
+        "Retevis RT1",
+        "Retevis RT2"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://baofengtech.com/product/pc03/",
+        "https://gmrsspecs.com/guides/program-gmrs-radio-chirp/"
+      ],
+      "notes": "BTECH states the PC03 uses a genuine FTDI FT232RL chip and works with Kenwood K1 jack radios from Baofeng, BTECH, Kenwood, Retevis, TYT, Wouxun, Radioddity, and other brands. It is sold in USB-A and USB-C versions and is described as CHIRP-ready on Windows, macOS, and Linux. BTECH states it does not program the UV-PRO, GMRS-PRO, GMRS-50PRO, UV-50PRO, DMR-6X2, DMR-6X2 PRO, or DA-7X2, or BTECH mobiles. The BTECH compatibility list also names the HYT TC286, TC386, TC2685, TC3865, TC6685, TC278, TC378, TC388, TC2100, and TC2088. Those HYT models are recorded here in this note because the model names were not normalized in this pass.",
+      "verified": true
+    },
+    {
+      "id": "btech-pc04",
+      "name": "BTECH PC04",
+      "radioConnector": "USB (type not stated)",
+      "usbChip": "not stated",
+      "radioIds": [
+        "BTECH GMRS-20V2"
+      ],
+      "oftenIncludedInBox": "not stated",
+      "sourceUrls": [
+        "https://gmrsspecs.com/guides/program-gmrs-radio-chirp/"
+      ],
+      "notes": "GMRS Specs states the BTECH GMRS-20V2 uses the BTECH PC04 cable. The connector type, chip type, and box inclusion are not stated in the sources read.",
+      "verified": true
+    },
+    {
+      "id": "baofeng-generic-pl2303",
+      "name": "Baofeng generic USB programming cable (PL2303)",
+      "radioConnector": "Kenwood 2-pin (K1)",
+      "usbChip": "Prolific",
+      "radioIds": [
+        "Baofeng UV-5R",
+        "Baofeng BF-F8HP",
+        "Baofeng UV-82"
+      ],
+      "oftenIncludedInBox": false,
+      "sourceUrls": [
+        "https://manuals.plus/ae/1005007120856968",
+        "https://www.chirpmyradio.com/projects/chirp/wiki/CableGuide/41",
+        "https://hamstart.com/guides/program-baofeng-with-chirp/"
+      ],
+      "notes": "The generic Baofeng cable manual identifies the chip as Prolific PL2303. The CHIRP CableGuide warns that many low-cost cables use counterfeit Prolific PL-2303 chips, that Prolific drivers now detect counterfeit chips and refuse to work with them, and that a cable can stop working after a driver update. CHIRP recommends FTDI cables instead. The radio list here names the common UV-5R family examples. The full UV-5R family list is under the RT Systems USB-K4Y and the BTECH PC03 entries, which use the same K1 plug with FTDI chips.",
+      "verified": true
+    },
+    {
+      "id": "baofeng-uv9r-waterproof-cable",
+      "name": "Baofeng UV-9R series waterproof programming cable",
+      "radioConnector": "Multi-pin waterproof screw-in",
+      "usbChip": "not stated",
+      "radioIds": [
+        "Baofeng UV-9R",
+        "Baofeng UV-9R Plus",
+        "Baofeng UV-9R Pro",
+        "Baofeng UV-9R Era",
+        "Baofeng UV-XR",
+        "Baofeng GT-3WP",
+        "Baofeng BF-A58",
+        "Baofeng BF-9700",
+        "Baofeng R760",
+        "Retevis RT6"
+      ],
+      "oftenIncludedInBox": "not stated",
+      "sourceUrls": [
+        "https://baofengradio.co.uk/baofeng-uv-9r-pro-ip68-waterproof-walkie-talkie-uhf-vhf-8w-dual-band-high-power-long-range-radio-programming-cable/",
+        "https://baofengradio.co.uk/baofeng-uv-9r-plus-ip67-waterproof-uhf-vhf-walkie-talkie-8w-ham-radio-programming-cable/?setCurrencyId=3",
+        "https://www.fleetwooddp.com/products/bf-tech-ca-waterproof-multi-pin-usb-programming-cable-for-uv-9r-series"
+      ],
+      "notes": "Baofeng UK and Fleetwood Digital state the UV-9R series uses a proprietary multi-pin screw-in waterproof connector to keep its IP67 and IP68 ratings, and that standard 2-pin K1 cables from the UV-5R do not fit. The chip type is not stated by these sellers. One retailer describes this cable type as typically using a PL2303 or CH340 chip, which is not a firm statement about any specific product, so the chip stays not stated. UK bundles include the cable with the radio. Standard box contents vary by seller, so box inclusion is marked not stated. CONFLICT: the RT Systems 2021 Product Guide lists the UV-9R, BF-9700, BF-A58, GT-3WP, and UV-XR under its USB-72 4-conductor 3.5mm cable. Both claims are recorded. This conflict must be resolved before publishing.",
+      "verified": false
+    }
+  ]
+}

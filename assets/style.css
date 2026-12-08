@@ -19,6 +19,8 @@ html[data-theme="dark"] {
   --focus: #ffd700;
   --table-head-bg: #222222;
   --table-alt-bg: #161616;
+  --flag-bg: #ffd700;
+  --flag-text: #000000;
 }
 
 html[data-theme="light"] {
@@ -34,6 +36,8 @@ html[data-theme="light"] {
   --focus: #b35c00;
   --table-head-bg: #e8e8e8;
   --table-alt-bg: #f7f7f7;
+  --flag-bg: #ffcc00;
+  --flag-text: #000000;
 }
 
 * {
@@ -271,4 +275,18 @@ ol.steps li {
 .sample-tag {
   font-weight: bold;
   text-transform: uppercase;
+}
+
+/* UNVERIFIED flag: bold word-first flag, never color-only.
+   Black bold text on a gold chip, with a border, so it reads in both
+   the dark theme (black page) and the light theme (white page). */
+.unverified-flag {
+  font-weight: bold;
+  text-transform: uppercase;
+  background: var(--flag-bg);
+  color: var(--flag-text);
+  border: 2px solid var(--border);
+  border-radius: 0.3em;
+  padding: 0.1em 0.4em;
+  white-space: nowrap;
 }

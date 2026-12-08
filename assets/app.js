@@ -249,11 +249,15 @@ if (typeof document !== "undefined") {
         });
         return label;
       }
-      var html = '<table><caption>Sample cable catalog. Sample data only.</caption><thead><tr>' +
-        '<th scope="col">Cable</th><th scope="col">Radio plug</th><th scope="col">USB chip</th>' +
+      var html = '<table><caption>Cable catalog. Real sourced first pass, published 2026-12-07. Entries marked UNVERIFIED are still being checked against sources.</caption><thead><tr>' +
+        '<th scope="col">Cable</th><th scope="col">Status</th><th scope="col">Radio plug</th><th scope="col">USB chip</th>' +
         '<th scope="col">Fits these radios</th><th scope="col">Notes</th></tr></thead><tbody>';
       cablesData.cables.forEach(function (c) {
-        html += "<tr><th scope=\"row\">" + escapeHtml(c.name) + "</th><td>" + escapeHtml(c.radioConnector) +
+        var status = (c.verified === false)
+          ? '<strong class="unverified-flag">UNVERIFIED</strong>'
+          : "Checked";
+        html += "<tr><th scope=\"row\">" + escapeHtml(c.name) + "</th><td>" + status +
+          "</td><td>" + escapeHtml(c.radioConnector) +
           "</td><td>" + escapeHtml(c.usbChip) + "</td><td>" + escapeHtml(c.radioIds.map(radioLabel).join(", ")) +
           "</td><td>" + escapeHtml(c.notes) + "</td></tr>";
       });
